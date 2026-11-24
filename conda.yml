@@ -1,4 +1,4 @@
-name: ex14_sol
+name: exercise_14
 channels:
   - conda-forge
   - defaults
