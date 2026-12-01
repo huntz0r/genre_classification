@@ -6,17 +6,17 @@ flavors:
     loader_module: mlflow.sklearn
     model_path: model.pkl
     predict_fn: predict
-    python_version: 3.13.18
+    python_version: 3.10.22
   sklearn:
     code: null
     pickled_model: model.pkl
     serialization_format: cloudpickle
-    sklearn_version: 1.7.2
+    sklearn_version: 1.0.2
 is_signature_from_type_hint: false
 mlflow_version: 3.2.0
 model_id: null
-model_size_bytes: 5220686
-model_uuid: 60747a16887542309dadf9db4be8517d
+model_size_bytes: 5065873
+model_uuid: c978eafe83d7445b808c97ce6debffe8
 prompts: null
 saved_input_example_info:
   artifact_path: input_example.json
@@ -37,4 +37,4 @@ signature:
   outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "object", "shape": [-1]}}]'
   params: null
 type_hint_from_example: false
-utc_time_created: '2026-12-01 17:56:41.057284'
+utc_time_created: '2026-12-01 18:59:02.029988'
